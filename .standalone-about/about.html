@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wu Xiaoliang (吴小亮) — Academic Profile</title>
+  <meta name="description" content="Wu Xiaoliang (吴小亮). Email: xiaoliangshenle@hnu.edu.cn. Hunan University." />
+  <style>
+    :root {
+      --bg: #f7f5f1;
+      --card: #ffffff;
+      --text: #1c1b19;
+      --muted: #5c5852;
+      --line: #e4e0d8;
+      --accent: #2f5d50;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background: radial-gradient(1200px 600px at 50% -10%, #efeae1 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    main {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+    .card {
+      width: min(520px, 100%);
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 36px 28px 32px;
+      text-align: center;
+      box-shadow: 0 12px 40px rgba(40, 30, 10, 0.06);
+    }
+    img.avatar {
+      width: 168px;
+      height: 168px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      box-shadow: 0 0 0 1px var(--line), 0 8px 20px rgba(0,0,0,0.08);
+      margin-bottom: 18px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .aka {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    .rows {
+      text-align: left;
+      margin: 0 auto;
+      max-width: 360px;
+      border-top: 1px solid var(--line);
+      padding-top: 16px;
+    }
+    .row {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      gap: 8px;
+      padding: 8px 0;
+      font-size: 0.98rem;
+      line-height: 1.45;
+    }
+    .label { color: var(--muted); }
+    .value a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .value a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <img class="avatar" src="/images/profile.jpg" alt="Wu Xiaoliang (吴小亮)" />
+      <h1>吴小亮</h1>
+      <p class="aka">Wu Xiaoliang · Shen Le (shenle)</p>
+      <div class="rows">
+        <div class="row"><div class="label">Email</div><div class="value"><a href="mailto:xiaoliangshenle@hnu.edu.cn">xiaoliangshenle@hnu.edu.cn</a></div></div>
+        <div class="row"><div class="label">Affiliation</div><div class="value">Hunan University (湖南大学)</div></div>
+        <div class="row"><div class="label">Status</div><div class="value">First-year Master's student (研一)</div></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -8,16 +8,6 @@ tags:
   - 上课笔记
   - 本科毕设论文相关
 ---
-# Shen Le (shenle)
-
-**Email:** 2575451471@qq.com
-
-**Affiliation:** Hunan University (湖南大学) · First-year Master's student (研一)
-
-**Academic profile:** [About](./about.md)
-
----
-
 # 欢迎来到 shenle_blogs
 这是我的博客主页。  
 

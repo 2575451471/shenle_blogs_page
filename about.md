@@ -3,18 +3,14 @@ title: About
 publish: true
 ---
 
-# About / 个人学术主页
+# About
 
-**Name / 姓名:** Shen Le (shenle)
+<!-- Quartz source kept for sync; public /about is overwritten by standalone HTML in push_pages.bat -->
 
-**Email / 邮箱:** 2575451471@qq.com
+**Name:** Wu Xiaoliang (吴小亮) / Shen Le (shenle)
 
-**Affiliation / 单位:** Hunan University (湖南大学)
+**Email:** xiaoliangshenle@hnu.edu.cn
 
-**Status / 身份:** First-year Master's student (研一)
+**Affiliation:** Hunan University (湖南大学)
 
-**Homepage:** https://2575451471.github.io/
-
-**GitHub:** https://github.com/2575451471
-
-**Blog:** https://www.cnblogs.com/shenleblog/
+**Status:** First-year Master's student (研一)
